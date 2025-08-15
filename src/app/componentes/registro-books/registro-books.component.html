@@ -1,0 +1,43 @@
+
+<body>
+    <form class="form-container" [formGroup]="registro" (ngSubmit)="registrar()">
+        <div class="form-decoration">
+            <div class="decoration-circle circle-1"></div>
+            <div class="decoration-circle circle-2"></div>
+            <div class="decoration-circle circle-3"></div>
+            <i class="fa-solid fa-car vehicle-icon icon-1"></i>
+            <i class="fa-solid fa-car vehicle-icon icon-2"></i>
+        </div>
+        
+        <h2>Registro de Libros</h2>
+        
+        <div class="form-group">
+            <label for="tipo">Título del Libro</label>
+            <input formControlName="titulo" type="text" id="tipo" name="tipo" required placeholder="Ingrese el título del libro">
+        </div>
+        
+
+        <div class="form-group">
+            <label for="marca">Autor del libro</label>
+            <input formControlName="autor" type="text" id="marca" name="marca" required placeholder="Ingrese el autor del libro">
+        </div>
+        
+
+        <div class="form-group">
+            <label for="anio">Año de publicación</label>
+            <input formControlName="anio" type="number" id="anio" name="anio" min="1900" max="2099" required 
+            placeholder="Ingrese el año de publicación">
+        </div>
+        
+
+        <div class="form-group">
+            <label for="placa">Precio</label>
+            <input formControlName="precio" type="text" id="placa" name="placa" required placeholder="Ingrese el precio del libro">
+        </div>
+        
+        <!-- Botón -->
+        <button type="submit">
+            <i class="fas fa-car-side"></i> Registrar Libro
+        </button>
+    </form>
+</body>
